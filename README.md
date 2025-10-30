@@ -1,0 +1,1 @@
+This folder contains materials for learning and techniques of NLP from start to advance. Class notes are also available in this folder.
